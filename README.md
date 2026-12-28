@@ -9,6 +9,9 @@ May you find what you seek here.
 
 **Seeking AI/ML and data science roles.** Also seeking software development roles.
 
+**Skills:** Python, Java, SQL (PostgreSQL), PyTorch, scikit-learn, pandas, NumPy, Flask, OpenCV<br>
+My full skill lists are on page 2 of my [AI/ML résumé](https://www.faycalkilali.com/docs/faycal_kilali_resume_2pager.pdf#page=2) and my [software résumé](https://www.faycalkilali.com/docs/faycal_kilali_resume_2pager_software.pdf#page=2).
+
 [Website](https://www.faycalkilali.com/) · [Demos](https://www.faycalkilali.com/demos/) · [AI/ML&nbsp;résumé](https://www.faycalkilali.com/docs/faycal_kilali_resume_2pager.pdf) · [Software&nbsp;résumé](https://www.faycalkilali.com/docs/faycal_kilali_resume_2pager_software.pdf) · [LinkedIn](https://www.linkedin.com/in/faycalkilali/) · [root@faycalkilali.com](mailto:root@faycalkilali.com)
 
 [![Move the puck to try my machine learning models. The picture shows a hockey rink with a puck 21 feet from the net and a 13% chance of a goal.](rink.svg)](https://www.faycalkilali.com/#puck)
